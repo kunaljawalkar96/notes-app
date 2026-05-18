@@ -1,0 +1,89 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Inter', Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f4f6f9;
+        }
+
+        .container {
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            width: 320px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+            position: relative;
+            left: 20px;
+        }
+
+        h2 {
+            margin-bottom: 25px;
+            color: #222;
+            font-size: 1.6rem;
+            font-weight: 600;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            text-decoration: none;
+            color: #fff;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: background 0.3s ease, transform 0.2s ease;
+            position: relative;
+            right: 10px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .add {
+            background: #4CAF50;
+        }
+
+        .add:hover {
+            background: #43a047;
+        }
+
+        .view {
+            background: #2196F3;
+        }
+
+        .view:hover {
+            background: #1976d2;
+        }
+    </style>
+</head>
+<body>
+
+
+<div class="container">
+    <h2>📒 Notes App</h2>
+
+    <a href="{% url 'add' %}" class="btn add">+ Add Note</a>
+    <a href="{% url 'read' %}" class="btn view">📄 View Notes</a>
+</div>
+
+    <button style="width: 5%; position: relative;bottom: 300px; right:30px;background-color: red;border: none;"><a style="color: white; font-size:15px ; " href="{% url 'logout' %}">logout</a></button>
+
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<div class="container">
+    <h2>Add Note</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        <input type="text" name="name" placeholder="Enter title">
+        <textarea name="content" placeholder="Enter content"></textarea>
+
+        <button type="submit">Save</button>
+    </form>
+</div>
